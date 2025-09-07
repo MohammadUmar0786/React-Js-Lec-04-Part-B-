@@ -1,0 +1,28 @@
+.btn{
+    margin-right: 30px;
+    margin-top: 25px;
+    font-size: 18px;
+    color: gray;
+    font-weight: bold;
+}
+
+.btn:hover{
+    cursor: pointer;
+}
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#card{
+    background-color: #F8CB1D;
+}
+
+#card:hover{
+    cursor: pointer;
+}
+
+#card-container{
+    background-color: #f4f2ec;
+}
